@@ -1,1 +1,4 @@
 # solid-order-management-base
+#Este repositorio contiene la refactorización del proyecto Java Order Management System (OMS) para la actividad grupal de Calidad de Software (Semana 11, grupo Martes_GR_5: Jonathan Tipan, Ronny Quispe y Wilson Egas), 
+
+#Aplicando los cinco principios SOLID (SRP, OCP, LSP, ISP y DIP). Se separaron las responsabilidades de facturación y notificación (InvoiceGenerator, OrderNotifier), se incorporó el descuento VIP del 20 % mediante políticas extensibles (DiscountPolicy), se unificó el contrato polimórfico de pagos (Payment) sin verificaciones por tipo concreto, se segregaron las interfaces de notificación por canal y se desacopló la persistencia mediante OrderRepository (incluyendo un repositorio alternativo con auditoría), conservando las 8 pruebas de regresión originales y ampliando la suite de verificación reproducible
